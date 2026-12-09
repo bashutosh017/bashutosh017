@@ -1,38 +1,113 @@
-<h1 align="center">Hi 👋, I'm ASHUTOSH BISWAL</h1>
-<h3 align="center">A passionate machine learning, backend and AI developer from India</h3>
+# Hi, I'm Ashutosh Biswal 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=bashutosh017&label=Profile%20views&color=0e75b6&style=flat" alt="bashutosh017" /> </p>
+### AI/ML Engineer | Backend Developer | Software Engineer
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=bashutosh017" alt="bashutosh017" /></a> </p>
+I'm a developer from **India** interested in building practical software solutions through Artificial Intelligence, Machine Learning, backend engineering, and modern development technologies.
 
-- 🔭 I’m currently working on [Netra](https://github.com/bashutosh017/Netra-An-Automated-Smart-Traffic-Lane-Accident-Monitoring-System.git)
+I enjoy turning ideas into working applications — from developing machine learning models and designing backend systems to building complete applications and experimenting with new technologies.
 
-- 🌱 I’m currently learning **react frameworks and more machine learning and AI mechanism**
+- 🔭 **Currently building:** AI-powered applications and intelligent systems.
+- 🌱 **Currently exploring:** Machine Learning, Deep Learning, AI engineering, backend architecture, and cloud technologies.
+- 🧠 **Interested in:** AI/ML, Computer Vision, LLMs, AI Agents, Backend Systems, and Cybersecurity.
+- 🛠️ **Development approach:** Learn by building, experimenting, and solving real-world problems.
+- 🤝 **Open to:** Interesting projects, collaboration, and open-source contributions.
+- 🌐 **Portfolio:** [ashutoshbiswal.vercel.app](https://ashutoshbiswal.vercel.app)
+- 📫 **Email:** [bashutosh017@gmail.com](mailto\:bashutosh017@gmail.com)
 
-- 👯 I’m looking to collaborate on [Zenith-PM](https://github.com/bashutosh017/Zenith-PM.git)
+---
 
-- 🤝 I’m looking for help with [Netra](https://github.com/bashutosh017/Netra-An-Automated-Smart-Traffic-Lane-Accident-Monitoring-System.git)
+## 🚀 Featured Projects
 
-- 👨‍💻 All of my projects are available at [https://ashutoshbiswal.vercel.app/](https://ashutoshbiswal.vercel.app/)
+### 1. Netra — Intelligent Traffic Monitoring System
 
-- 💬 Ask me about **machine learning and problematic**
+An automated traffic monitoring system designed to analyze video streams, detect and track vehicles, monitor lane violations, and generate real-time alerts.
 
-- 📫 How to reach me **bashutosh017@gmail.com**
+**Technologies:** Python, YOLO, OpenCV, ByteTrack, FastAPI, PostgreSQL, React, WebSockets.
 
-- 📄 Know about my experiences [https://ashutoshbiswal.vercel.app/](https://ashutoshbiswal.vercel.app/)
+[View Repository →](https://github.com/bashutosh017/Netra-An-Automated-Smart-Traffic-Lane-Accident-Monitoring-System)
 
-- ⚡ Fun fact **I think I am the one.....**
+### 2. GST Geno — Offline GST Invoice Generator
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/connect-ashutosh-biswal/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="connect-ashutosh-biswal/" height="30" width="40" /></a>
-</p>
+An offline-first Android application designed to simplify GST invoice creation, customer management, product catalogues, and invoice history.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+**Technologies:** React Native, Expo, TypeScript, SQLite.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=bashutosh017&show_icons=true&locale=en&layout=compact" alt="bashutosh017" /></p>
+[View Repository →](https://github.com/bashutosh017/GST-geno)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=bashutosh017&show_icons=true&locale=en" alt="bashutosh017" /></p>
+### 3. Credit Card Approval Predictor
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=bashutosh017&" alt="bashutosh017" /></p>
+A machine learning application that predicts credit card approval outcomes using financial and applicant-related indicators.
+
+**Technologies:** Python, LightGBM, Pandas, NumPy, Scikit-learn, Flask.
+
+[View Repository →](https://github.com/bashutosh017/Credit-Card-Approval-Model-live)
+
+### 4. AI Resume Analyzer
+
+An AI-powered resume analysis project designed to evaluate resumes against job descriptions and provide relevant insights.
+
+**Technologies:** Python, Machine Learning, NLP.
+
+[View Repository →](https://github.com/bashutosh017/AI-Resume-Analyzer)
+
+### 5. Zenith-PM — Developer-First Project Management
+
+A lightweight project management platform focused on Agile workflows, Scrum sprints, and Kanban boards.
+
+**Technologies:** Python, FastAPI, Streamlit, PostgreSQL.
+
+[View Repository →](https://github.com/bashutosh017/Zenith-PM)
+
+---
+
+## 💻 Tech Stack
+
+### Programming Languages
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,cpp,rust,ts,go,java](https://skillicons.dev/icons?i=python,cpp,rust,ts,go,java)" alt="Python, C++, Rust, TypeScript, Go, Java" /> \</p>
+
+### Backend & Database
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=flask,fastapi,postgres,mongodb,express,nodejs,redis](https://skillicons.dev/icons?i=flask,fastapi,postgres,mongodb,express,nodejs,redis)" alt="Flask, FastAPI, PostgreSQL, MongoDB, Express, Node.js, Redis" />
+\</p>
+
+### AI / Machine Learning
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,opencv](https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,opencv)" alt="Scikit-learn, PyTorch, TensorFlow, OpenCV" /> \</p>
+
+### Frontend & Mobile Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,expo](https://skillicons.dev/icons?i=html,css,js,react,expo)" alt="HTML, CSS, JavaScript, React, Expo" />
+\</p>
+
+\<p>   \<img src="[https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="React Native" /> \</p>
+
+### Tools & Technologies
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=docker,git,github,aws,postman,vscode,linux](https://skillicons.dev/icons?i=docker,git,github,aws,postman,vscode,linux)" alt="Docker, Git, GitHub, AWS, Postman, VS Code, Linux" />   \<img src="[https://img.shields.io/badge/Kiri-Tool-6C63FF?style=for-the-badge](https://img.shields.io/badge/Kiri-Tool-6C63FF?style=for-the-badge)" alt="Kiri" /> \</p>
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=bashutosh017&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=bashutosh017\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=bashutosh017&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=bashutosh017\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=bashutosh017&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=bashutosh017\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+
+---
+
+## 🤝 Let's Connect
+
+\<p align="left">   \<a href="[https://www.linkedin.com/in/connect-ashutosh-biswal/](https://www.linkedin.com/in/connect-ashutosh-biswal/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a>   \<a href="[https://ashutoshbiswal.vercel.app](https://ashutoshbiswal.vercel.app)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge\&logo=vercel)" alt="Portfolio" />   \</a>   \<a href="mailto\:bashutosh017\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"Build things that solve problems. Keep learning. Keep improving."\</i>
+\</p>
+
+\<p align="center">
+&#x20; Thanks for visiting my profile! ⭐
+\</p>
