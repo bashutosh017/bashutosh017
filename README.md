@@ -30,20 +30,22 @@ I am a software developer based in India, focused on building practical solution
 An automated traffic monitoring platform that analyzes video streams to detect and track vehicles, identify lane violations, and generate real-time alerts.
 
 **Tech:** Python, YOLO, OpenCV, ByteTrack, FastAPI, PostgreSQL, React, WebSockets
+
 **Repository:** [Netra](https://github.com/bashutosh017/Netra-An-Automated-Smart-Traffic-Lane-Accident-Monitoring-System)
 
 ### GST Geno: Offline GST Invoice Generator
 An offline-first Android application that simplifies GST invoice creation, customer management, product catalogues, and invoice history.
 
 **Tech:** React Native, Expo, TypeScript, SQLite
+
 **Repository:** [GST Geno](https://github.com/bashutosh017/GST-geno)
 
 ### Credit Card Approval Predictor
 A machine learning application that predicts credit card approval outcomes from financial and applicant-related indicators.
 
 **Tech:** Python, LightGBM, Pandas, NumPy, Scikit-learn, Flask
-**Repository:** [Credit Card Approval Predictor](https://github.com/bashutosh017/Credit-Card-Approval-Model-live)
 
+**Repository:** [Credit Card Approval Predictor](https://github.com/bashutosh017/Credit-Card-Approval-Model-live)
 
 ---
 
